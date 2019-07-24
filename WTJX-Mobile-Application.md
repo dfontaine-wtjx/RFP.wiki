@@ -1,0 +1,1 @@
+The Virgin Islands Public Broadcasting System (WTJX) is looking for an app developer to harness its online presence and assets into a comprehensive, user-friendly system. The qualified candidate should go to https://www.wtjx.org/rfp for a copy of the full RFP or contact Dino Fontaine at dfontaine@wtjx.org or at 340-718-3339. VIPBS is an Equal Opportunity Employer.
